@@ -1,0 +1,176 @@
+/*загальні стилі*/
+* {
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+  flex-shrink: 0;
+  box-sizing: border-box;
+  color: var(--color-000);
+  margin: 0;
+  font-family: 'Open Sans', sans-serif;
+  /*content-visibility: auto;*/
+}
+
+
+html, body, div {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+div {
+  display: flex;
+  flex-direction: column;
+  justify-content: normal;
+  align-items: center;
+  position: relative;
+}
+
+button {
+  border-radius: 2vmin;
+  border: none;
+}
+
+iframe {
+  border: none;
+}
+
+
+/*text*/
+h1 {
+  font-size: 2rem !important;
+}
+h2 {
+  font-size: 1.5rem !important;
+}
+h3 {
+  font-size: 1.17rem !important;
+}
+
+
+/*кнопка гамбургер-меню*/
+.page-btn-line-1,
+.page-btn-line-2,
+.page-btn-line-3,
+#page-btn,
+.panel-page {
+  transition: all 0.3s ease;
+}
+
+#page-btn.active {
+  background-image: var(--gradient-9) !important;
+}
+
+/*#page-btn.active .panel-page {
+  right: 0% !important;
+}*/
+
+#page-btn.active .page-btn-line-1 {
+  transform: rotate(45deg);
+  top: 45%;
+  left: 5%;
+  width: 90%;
+}
+#page-btn.active .page-btn-line-2 {
+  opacity: 0;
+}
+#page-btn.active .page-btn-line-3 {
+  transform: rotate(-45deg);
+  top: 45%;
+  left: 5%;
+  width: 90%;
+}
+
+
+
+/*стилі для Markdown*/
+.markdown h1 {margin: 5vmin auto;}
+.markdown h2 {margin: 4vmin auto;}
+.markdown h3 {margin: 3vmin auto;}
+.markdown ul {margin: 5vmin auto;}
+.markdown li {margin: 5vmin auto;}
+
+
+.fa-solid {
+  font-size: clamp(2rem, 4vh, 2.5rem);
+  /*transition: 0.3s ease;*/
+}
+.fa-solid-1 {
+  font-size: 90%;
+}
+
+
+.button1 {
+  display: none !important;
+}
+
+
+.anime-1:hover {
+  animation: anime-active 0.7s ease;
+}
+
+@keyframes anime-active {
+  0% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-1vmax) scale(0.95);
+  }
+  100% {
+    transform: translateY(0) scale(1);
+  }
+}
+
+
+
+/*.fa-solid:active, .fa-solid:hover, .fa-solid:focus {
+  transform: scale(0.80);
+}*/
+
+
+.fa-solid:active, .fa-solid:hover, .fa-solid:focus {
+  animation: button-active-1 0.6s ease;
+}
+
+@keyframes button-active-1 {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(0.70);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+
+
+/*стилі для альбомного режима*/
+@media (orientation: landscape) {
+  .panel-recomeng-1 {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+  
+  .fa-solid-1 {
+    font-size: 90%;
+  }
+  
+  .filter-1 {
+    grid-template-columns: repeat(6, 1fr) !important;
+  }
+  
+  .filter-2 {
+    grid-template-columns: repeat(8, 1fr) !important;
+    padding: 0 0.375vw 0 0.375vw !important;
+  }
+  
+  
+  .anime-viewing-grid-1 {
+    grid-template-columns: repeat(1, 1fr 1.5fr) !important;
+  }
+  
+  .characters-grid-1 {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
