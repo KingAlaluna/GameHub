@@ -1,5 +1,4 @@
-// фільтри аніме
-// загальний шаблон фільтра
+// general template filter
 class Filter1 {
   constructor(name, url) {
     this.name = name;
@@ -8,23 +7,23 @@ class Filter1 {
 }
 
 
-// загальні фільтри
-const filtersGenerals = [
+// generals filter
+export const filtersGenerals = [
   new Filter1('Топ', 'popularity'),
   new Filter1('Новинки', 'release-date'),
 ];
 
 
-// фільтри платформ
-const filtersPlatforms = [
+// platforms filter
+export const filtersPlatforms = [
   new Filter1('Всі', 'all'),
   new Filter1('ПК (Windows)', 'pc'),
   new Filter1('Веб Браузер', 'browser'),
 ];
 
 
-// фільтри жанрів
-const filterGenres = [
+// genres filter
+export const filterGenres = [
   new Filter1('MMORPG', 'mmorpg'),
   new Filter1('Шутер', 'shooter'),
   new Filter1('Стратегія', 'strategy'),
@@ -42,8 +41,8 @@ const filterGenres = [
 ];
 
 
-// фільтри тем
-const filtersTopics = [
+// themes filter
+export const filtersTopics = [
   new Filter1('Фентезі', 'fantasy'),
   new Filter1('Наукова фантастика', 'sci-fi'),
   new Filter1('Мілітарі', 'military'),
@@ -55,8 +54,8 @@ const filtersTopics = [
 ];
 
 
-// фільтри графіки
-const filtersGraphics = [
+// graphics filter
+export const filtersGraphics = [
   new Filter1('3D', '3d'),
   new Filter1('2D', '2d'),
   new Filter1('Сайнд-скролер', 'side-scroller'),
@@ -68,10 +67,10 @@ const filtersGraphics = [
 
 
 
-//вибрані фільтри
-const arrayGenerals = [];
-const arrayPlatforms = [];
-const arrayGenres = [];
-const arrayTopics = [];
-const arrayGraphics = [];
+//вибрані filter
+export const arrayGenerals = [];
+export const arrayPlatforms = [];
+export const arrayGenres = [];
+export const arrayTopics = [];
+export const arrayGraphics = [];
 

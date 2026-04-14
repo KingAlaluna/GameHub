@@ -1,9 +1,15 @@
-function GameDetails() {
+import {e, s, f} from '../../data/config.js';
+import {Text1, Text7} from '../../layout/texts.js';
+import {CopyFooter} from '../../layout/copy-footer.js';
+import {ui} from '../../style-templates/all.js';
+
+
+export function GameInfo() {
   const g = s();
   const i = g.isGameDetails;
   console.log('isGameDetails', g.isGameDetails);
   
-  useEffect(() => {
+  f(() => {
     fetch(`https://corsproxy.io/https://www.freetogame.com/api/game?id=${g.isGameData}`)
       .then(response => response.json())
       .then(data => {
@@ -29,7 +35,7 @@ function GameDetails() {
     e(GDSynopsis, {des: i?.description}),
     e(Text1, {text: 'Скриншоти:'}),
     e(GDScreenshot, {screenshots: i?.screenshots}),
-    e(AllLawProtected1),
+    e(CopyFooter),
   );
 }
 

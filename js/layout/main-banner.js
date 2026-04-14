@@ -1,4 +1,9 @@
-function TopBanner() {
+import {e, s} from '../data/config.js';
+import {ui} from '../style-templates/all.js';
+import {Btn7} from '../layout/btns.js';
+
+
+export function MainBanner() {
   return e(
     'div',
     {
@@ -69,7 +74,7 @@ function BtnPanel() {
       },
       className: `w-max flex-row`,
     },
-    e(Button7, {className: 'fa-magnifying-glass', onClick: () => g.setIsInputSearshAc(!g.isInputSearshAc), bg: g.isInputSearshAc ? 'var(--gradient-9)' : 'var(--gradient-5)' }),
+    e(Btn7, {className: 'fa-magnifying-glass', onClick: () => g.setIsInputSearshAc(!g.isInputSearshAc), bg: g.isInputSearshAc ? 'var(--gradient-9)' : 'var(--gradient-5)' }),
     e(ThemeBtn, {}),
     e(PageBtn),
   );

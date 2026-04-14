@@ -5,18 +5,24 @@
   <meta http-equiv="X-UA-Compatible" content="IE=Edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="GameHub">
-
-
-  <title>GameHub-SPA</title>
+  <title>GameHub</title>
+  <link rel="icon" href="img/my-logo/logo.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.json">
+  
+  
   <!--tailwind.css-->
   <script defer src="https://cdn.tailwindcss.com"></script>
   
   <!-- Custom Styles -->
-  <link rel="stylesheet" href="css/light-theme.css">
-  <link rel="stylesheet" href="css/dark-theme.css">
+  <link rel="stylesheet" href="css/themes/general.css">
+  <link rel="stylesheet" href="css/themes/light.css">
+  <link rel="stylesheet" href="css/themes/dark.css">
+  
+  <link rel="stylesheet" href="css/utils.css">
   <link rel="stylesheet" href="css/main-style.css">
   
-  <!--бібліотеки-->
+  
+  <!--lib-->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   
   <!--шрифти-->
@@ -25,9 +31,6 @@
   
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Open+Sans:wght@400;600&family=Oswald:wght@400;500;700&display=swap">
   
-  
-  <!--logo в браузері-->
-  <link rel="icon" href="img/logo.svg" type="image/svg">  
 </head>
 
 <body>
@@ -46,36 +49,6 @@
     
   </div>
   
-  
-  <script defer src="https://unpkg.com/preact@10.20.1/dist/preact.min.js"></script>
-  <script defer src="https://unpkg.com/preact@10.20.1/hooks/dist/hooks.umd.js"></script>
-  
-  
-  <script defer src="https://unpkg.com/navigo@8.11.1/lib/navigo.min.js"></script>
-  
-  
-  <!--data-->
-  <script defer src="js/data/config.js"></script>
-  <script defer src="js/data/navigo.js"></script>
-  
-  <script defer src="js/data/styleSample.js"></script>
-  <script defer src="js/data/componentsInterface.js"></script>
-  <script defer src="js/data/filterGame.js"></script>
-  
-  
-  <!--logic-->
-  <script defer src="js/logic/TopBanner.js"></script>
-  <script defer src="js/logic/Root.js"></script>
-  
-  <script defer src="js/logic/Main.js"></script>
-  <script defer src="js/logic/Filter.js"></script>
-  <script defer src="js/logic/RenderGameLists.js"></script>
-  <script defer src="js/logic/GameDetails.js"></script>
-  
-  
-  <script defer src="sw-init.js"></script>
-  
-  <!--main logic-->
-  <script defer src="MainLogic.js"></script>  
+  <script type="module" src="js/logic/main-logic.js"></script>
 </body>
 </html>

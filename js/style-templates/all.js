@@ -1,5 +1,5 @@
 //
-//загальні шаблони / цукор
+//general template / цукор
 //
 const bgImgGr1 = (gr) => `bg-[image:var(--gradient-${gr})]`;
 const bgImgGr2 = (gr1, gr2) => `bg-[image:var(--gradient-${gr1}),var(--gradient-${gr2})]`;
@@ -10,9 +10,9 @@ const b2 = `border-transparent [background-clip:padding-box,border-box] [backgro
 
 
 //
-//дані стилів
+//style tempale data
 //
-const ui = {
+export const ui = {
   //
   //button 
   //
@@ -25,7 +25,7 @@ const ui = {
   //grid
   //
   grid1: `grid grid-cols-[repeat(3,1fr)] grid-rows-[1fr] justify-item-center`,
-  grid2: `grid grid-cols-[repeat(1,1fr)] justify-item-center`,
+  grid2: `grid grid-cols-[repeat(auto-fill,minmax(var(--games-cols),1fr))] justify-item-center`,
   grid3: `grid grid-cols-[repeat(4,1fr)] justify-item-center`,
   
   

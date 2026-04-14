@@ -1,3 +1,18 @@
+import '../../sw-init.js';
+import {router, e, GlobalContext} from '../data/config.js';
+import {render} from 'https://esm.sh/preact@10.20.1';
+import {useState, useEffect} from 'https://esm.sh/preact@10.20.1/hooks';
+import {Root} from './root.js';
+import {MainBanner} from '../layout/main-banner.js';
+
+
+tailwind.config = {
+  corePlugins: {
+    preflight: false,
+  }
+};
+
+
 function MainLogic() {
   //хуки
   const [isPage, setIsPage] = useState('Main');
@@ -57,63 +72,8 @@ function MainLogic() {
     setIsGameFavourite,
     isInputSearshAc,
     setIsInputSearshAc,
-    
-    /*
-    isActAnimeType,
-    setIsActAnimeType,
-    isActAnimeYear,
-    setIsActAnimeYear,
-    
-    isActAnimeType2,
-    setIsActAnimeType2,
-    isActAnimeYear2,
-    setIsActAnimeYear2,
-    */
   };
   
-  
-  /*return e(
-    HashRouter, null,
-    e(
-      GlobalContext.Provider, { value: allState },
-      e(TopBanner),
-      e(Routes, null,
-        e(Route, {element: e(Root)},
-          e(Route, {path: '/', element: e(Main)}),
-          e(Route, {path: `/GameDetails`, element: e(GameDetails)}),
-        ),
-      ),
-    ),
-    //TopBanner
-  );*/
-  
-  /*return e(
-  Router, null, // Аналог HashRouter (базовая обертка)
-  e(
-    GlobalContext.Provider, { value: allState },
-    e(TopBanner), // Баннер будет виден на всех страницах
-    
-    e(Switch, null, // Аналог Routes (выбирает только один путь)
-      
-      // В Wouter нет прямого аналога вложенного Route с "Layout" (как твой Root)
-      // Поэтому мы просто оборачиваем нужные роуты в Root вручную
-      
-      e(Route, { path: '/' }, 
-        e(Root, null, e(Main))
-      ),
-      
-      e(Route, { path: '/GameDetails' }, 
-        e(Root, null, e(GameDetails))
-      ),
-
-      // 404 страница (опционально, если ни один путь не подошел)
-      e(Route, null, e('div', null, '404 - Страница не найдена'))
-    )
-  )*/
-  
-  
-  //console.log(isPage)
-  //console.log(Main);
   
   
   //router
@@ -124,7 +84,7 @@ function MainLogic() {
       },
       '/GameDetails/:id': (match) => {
         setIsGameData(match.data.id);
-        setIsPage('GameDetails');
+        setIsPage('GameInfo');
       },
       
     }).resolve();
@@ -135,7 +95,7 @@ function MainLogic() {
   return e(
     GlobalContext.Provider, {value: allState},
     [
-      e(TopBanner),
+      e(MainBanner),
       e(Root),
     ],
   );
@@ -143,13 +103,8 @@ function MainLogic() {
 
 }
 
-/*
-const root = ReactDOM.createRoot(document.getElementById('root'));
-root.render(e(MainLogic));
-*/
-// В Preact/Compat мы используем прямой метод render. 
-// Он принимает два аргумента: (ЧТО рендерим, КУДА рендерим)
-preact.render(e(MainLogic), document.getElementById('root'));
+
+render(e(MainLogic), document.getElementById('root'));
 
 
 

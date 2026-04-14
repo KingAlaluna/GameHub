@@ -1,6 +1,12 @@
+import {e, s, f, router} from '../data/config.js';
+import {ui} from '../style-templates/all.js';
+import {Text1} from './texts.js';
+import {GameContainer} from './wraps.js';
+
+
 //панелі з іграми
 //ігри рекомендуємо
-function PanelRecomeng1(props) {
+export function PanelRecomeng1(props) {
   return e(
     'div',
     {
@@ -22,7 +28,7 @@ function PanelRecomeng2(props) {
   
   const arrGame = Array.isArray(g.isGameLists) ? g.isGameLists?.slice(0, 100) : null;
   
-  useEffect(() => {
+  f(() => {
     const timer = setTimeout(() => {
       fetch(g.isGameUrl)
         ?.then(response => response?.json())

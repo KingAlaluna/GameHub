@@ -1,5 +1,23 @@
+import {e, s} from '../../data/config.js';
+import {Text3, Text2} from '../../layout/texts.js';
+import {Btn6} from '../../layout/btns.js';
+import {
+  arrayGraphics,
+  arrayTopics,
+  arrayGenres,
+  arrayPlatforms,
+  arrayGenerals,
+  
+  filtersGenerals,
+  filtersPlatforms,
+  filterGenres,
+  filtersTopics,
+  filtersGraphics,
+} from '../../data/filter-game.js';
+
+
 //фільтер
-function FilterPanel(props) {
+export function FilterPanel(props) {
   return e(
     'div',
     {
@@ -29,7 +47,7 @@ function FilterPanel2(props) {
     e(Text2, {text: props.text}),
     
     props?.btnFilters?.map?.((b, index) => 
-      e(Button6, {
+      e(Btn6, {
         key: index,
         text: b.name,
         isAc: props.isAc || null,
