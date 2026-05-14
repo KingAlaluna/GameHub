@@ -16,7 +16,7 @@ export const ui = {
   //
   //button 
   //
-  btn1: `w-auto h-[70%] aspect-[1/1] m-[2vmin] bg-[#f30]`,
+  btn1: `t-btn-1 w-auto h-[3rem] aspect-[1/1]`,
   btn2: `w-[70%] h-[7vh] m-[2vmin] bg-[#f30]`,
   btn3: `w-[90%] h-[clamp(35px,5vh,50px)] m-[clamp(5px,2vmin,10px)_auto] bg-[#fff]`,
   
@@ -25,7 +25,7 @@ export const ui = {
   //grid
   //
   grid1: `grid grid-cols-[repeat(3,1fr)] grid-rows-[1fr] justify-item-center`,
-  grid2: `grid grid-cols-[repeat(auto-fill,minmax(var(--games-cols),1fr))] justify-item-center`,
+  grid2: `grid grid-cols-[repeat(auto-fill,minmax(var(--games-cols),1fr))] p-[1rem] gap-[1rem]`,
   grid3: `grid grid-cols-[repeat(4,1fr)] justify-item-center`,
   
   

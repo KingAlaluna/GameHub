@@ -1,28 +1,25 @@
 import {e, s, f, router} from '../data/config.js';
 import {ui} from '../style-templates/all.js';
 import {Text1} from './texts.js';
-import {GameContainer} from './wraps.js';
+import {GameWrap} from './game.js';
 
 
 //панелі з іграми
 //ігри рекомендуємо
-export function PanelRecomeng1(props) {
+export function PanelGamesList(props) {
   return e(
     'div',
     {
-      style: {
-        backgroundImage: 'var(--gradient-2), var(--gradient-17)',
-      },
       className: ` h-max`,
     },
     e(Text1, {text: props.text}),
-    e(PanelRecomeng2, {url: props.url || null, animeFavourite: props.animeFavourite || null, }),
+    e(WrapGamesList, {url: props.url || null, animeFavourite: props.animeFavourite || null, }),
   );
 }
 
 
 //панель ігри рекомендую
-function PanelRecomeng2(props) {
+function WrapGamesList(props) {
   const g = s();
   //const navigate = useNavigate();
   
@@ -49,16 +46,14 @@ function PanelRecomeng2(props) {
   return e(
     'div',
     {
-      style: {
-      },
-      className: `${ui.grid2} panel-recomeng-1 h-max items-start justify-items-center`,
+      className: `${ui.grid2} h-max items-start justify-items-center`,
     },
     
     
     arrGame && arrGame?.length > 0 ? arrGame.map((game) => {
       const alreadyFavorite = g.isGameFavourite.some(i => i.id === game.id);
       
-      return e(GameContainer, { 
+      return e(GameWrap, { 
         key: game.id,
         img: game.thumbnail,
         title: game.title,

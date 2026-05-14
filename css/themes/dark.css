@@ -1,6 +1,6 @@
 [data-theme="dark"] {
   /*кольори*/
-  --color-000: #fff;
+  --color-000: hsla(160, 50%, 95%, 1);
   --color-f00: #f00;
   --color-fb0: #fb0;
   --color-fff: #000;
@@ -15,25 +15,22 @@
   */
   /*сторінки*/
   --gradient-1: 
-    radial-gradient(at 50% 50%, hsla(245, 100%, 9%, 1) 0%, transparent 50%),
-    linear-gradient(var(--color-fff), var(--color-fff));
+    linear-gradient(0deg, hsla(200, 50%, 10%, 1) 1px, transparent 1px),
+    linear-gradient(90deg, hsla(200, 50%, 10%, 1) 1px, transparent 1px);
   
   
   
   /*блоки з аніме топ та іншими*/
   --gradient-2: 
-    radial-gradient(at 100% 0%, hsla(220, 100%, 9%, 1) 0%, transparent 30%),
-    radial-gradient(at 100% 100%, hsla(240, 100%, 9%, 1) 0%, transparent 30%),
-    radial-gradient(at 0% 100%, hsla(260, 100%, 9%, 1) 0%, transparent 30%),
-    radial-gradient(at 0% 0%, hsla(280, 100%, 9%, 1) 0%, transparent 30%),
-    linear-gradient(var(--color-fff), var(--color-fff));
+    linear-gradient(0deg, var(--neon) 1px, transparent 1px),
+    linear-gradient(90deg, var(--neon) 1px, transparent 1px);
   
   
   
   /*всі права захищені*/
   --gradient-3: 
-    radial-gradient(at 50% 50%, hsla(260, 100%, 20%, 1) 0%, transparent 80%),
-    linear-gradient(var(--color-fff), var(--color-fff));
+    linear-gradient(0deg, var(--neon) 1px, transparent 1px),
+    linear-gradient(90deg, var(--neon) 1px, transparent 1px);
   
   
   /*прозоре скло нижнього банера*/
@@ -78,10 +75,9 @@
   
   
   /*головний банер*/
-  --gradient-16:
-    radial-gradient(at 50% 0%, hsla(220, 70%, 20%, 1) 0, transparent 70%),
-    radial-gradient(at 50% 100%, hsla(240, 50%, 10%, 1) 0, transparent 70%),
-    linear-gradient(180deg, hsla(220, 50%, 20%, 1) 0, hsla(260, 100%, 10%, 1) 100%);
+  --gradient-16: 
+    linear-gradient(0deg, var(--neon) 1px, transparent 1px),
+    linear-gradient(90deg, var(--neon) 1px, transparent 1px);
   
   
   /*обводка ОДНОГО із значень top/bottom/left/right*/
@@ -101,7 +97,20 @@
   
   /*назва аніме*/
   --gradient-19: linear-gradient(180deg, hsla(240, 100%, 80%, 1), hsla(280, 100%, 80%, 1));
-
+  
+  
+  
+  /*projects*/
+  --project-type-bg: var(--black-850);
+  
+  --status-alpha-color: var(--red-400);
+  --status-alpha-bg: var(--black-850);
+  --status-alpha-border-color: var(--red-400);
+  
+  --status-beta-color: var(--yellow-400);
+  --status-beta-bg: var(--black-850);
+  --status-beta-border-color: var(--yellow-400);
+  
 }
 
 
@@ -127,5 +136,18 @@
   
   --theme-img: url(../img/style/dark-theme.svg);
   
+  
+  --gradient-6: linear-gradient(45deg, var(--neon2) 25%, var(--neon) 25%, var(--neon) 50%, var(--neon2) 50%, var(--neon2) 75%, var(--neon) 75%);
+  
+  --main-banner-bg: hsla(200, 50%, 10%, 0.9);
 }
 
+[data-theme="dark"] {
+  --btn-bg: hsla(200, 10%, 20%, 0.5);
+  --btn-bg-active: hsla(200, 10%, 85%, 1);
+  --btn-bg-active-shadow: inset 0 0 0.5rem hsla(200, 10%, 80%, 1);
+  --btn-active-color: hsla(160, 100%, 70%, 1);
+  --btn-theme-color: #0ff;
+  
+  
+}

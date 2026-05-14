@@ -11,10 +11,10 @@ export function MainMenu() {
       style: {
         
       },
-      className: `panel-page absolute top-[0%] 
-        ${g.isPanelPage ? 'right-[0%]' : 'right-[clamp(-200px,-50%,-150px)]'} 
-        w-[clamp(150px,50%,200px)] bg-[var(--color-2)] overflow-auto 
-        backdrop-blur-sm`,
+      className: `panel-page fixed top-[4rem] 
+        ${g.isPanelPage ? 'right-[0]' : 'right-[-16rem]'} 
+        w-[16rem] h-[calc(100%-4rem)] bg-[var(--color-2)] overflow-auto 
+        backdrop-blur-[20px] p-[1rem]`,
     },
     e(FilterPanel),
   );

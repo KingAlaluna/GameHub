@@ -21,6 +21,9 @@
   <link rel="stylesheet" href="css/utils.css">
   <link rel="stylesheet" href="css/main-style.css">
   
+  <link rel="stylesheet" href="css/layout/main-banner.css">
+  <link rel="stylesheet" href="css/layout/footer-copy.css">
+  
   
   <!--lib-->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -34,21 +37,11 @@
 </head>
 
 <body>
-<script>
-  window.onerror = function(message, source, lineno, colno, error) {
-    console.error("КРИТИЧЕСКАЯ ОШИБКА:", message, "в файле:", source);
-    return false; // Позволяет ошибке вылетать в консоль дальше
-  };
-
-  window.onunhandledrejection = function(event) {
-    console.error("ПРОМИС СДОХ:", event.reason);
-  };
-</script>
-
   <div id="root">
     
   </div>
   
+  <script src="error.js"></script>
   <script type="module" src="js/logic/main-logic.js"></script>
 </body>
 </html>

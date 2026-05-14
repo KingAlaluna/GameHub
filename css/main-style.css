@@ -64,4 +64,9 @@ iframe {
 }
 
 
-
+.root {
+  background-image: var(--gradient-1);
+  background-size: 3rem 3rem;
+  background-repeat: repeat;
+  background-color: var(--color-fff);
+}

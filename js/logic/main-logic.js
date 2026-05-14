@@ -3,7 +3,6 @@ import {router, e, GlobalContext} from '../data/config.js';
 import {render} from 'https://esm.sh/preact@10.20.1';
 import {useState, useEffect} from 'https://esm.sh/preact@10.20.1/hooks';
 import {Root} from './root.js';
-import {MainBanner} from '../layout/main-banner.js';
 
 
 tailwind.config = {
@@ -94,10 +93,7 @@ function MainLogic() {
   
   return e(
     GlobalContext.Provider, {value: allState},
-    [
-      e(MainBanner),
-      e(Root),
-    ],
+    e(Root),
   );
 
 

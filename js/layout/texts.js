@@ -72,15 +72,15 @@ export function Text6(props) {
     {
       style: {
         display: props.text !=='' && props.text !=='#' && props.text !=='★' && props.text !=='+' && props.text !==undefined && props.text !=='undefined+' ? 'block' : 'none',
-        top: props.top || '3vmin',
-        left: props.left || '3vmin',
+        top: props.top || '8px',
+        left: props.left || '8px',
         right: props.right || 'auto',
         bottom: props.bottom || 'auto',
         color: props.color || `var(--neon)`,
       },
       //className: `fa-solid fa-solid-1 ${props.icon || ''} ${props.className || ''}`,
-      className: `bg-[var(--border)] 
-        absolute rounded-[1vmin] p-[1vmin] w-max h-max`,
+      className: `bg-[var(--bg-text)] 
+        absolute rounded-[calc(var(--radius)/2)] p-[0.1rem] w-max h-max`,
     },
     props.icon ? ` ${props.text}` : props.text,
   );
@@ -110,7 +110,7 @@ export function Text8(props) {
         wordBreak: 'break-word',
       },
       className: `${ui.border3} break-words text-[var(--color-333)] 
-        max-w-[96%] m-[2%_5%] p-[2vmin] h-max`,
+        max-w-[90%] m-[2%_5%] p-[2vmin] h-max rounded-[0.5rem]`,
     },
     props.text,
   );

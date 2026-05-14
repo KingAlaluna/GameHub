@@ -7,11 +7,7 @@ export function MainBanner() {
   return e(
     'div',
     {
-      style: {
-        backgroundImage: 'var(--gradient-16), linear-gradient(var(--color-fff), var(--color-fff)), var(--gradient-17)',
-        boxShadow: '0 0 2.5vh 2.5vh var(--color-1)',
-      },
-      className: `${ui.border1} panel-1 h-[clamp(60px,8%,80px)] z-[1] flex-row justify-between`,
+      className: `p-[0_1rem] fixed top-0 left-0 bg-[var(--main-banner-bg)] h-[4rem] z-[100] flex-row justify-between`,
     },
     e(LogoPanel),
     e(BtnPanel),
@@ -24,30 +20,27 @@ function LogoPanel() {
   return e(
     'div',
     {
-      style: {
-      },
-      className: 'w-max flex-row',
+      className: 'm-[0_1rem_0_0] gap-[0.5rem] flex-[0_1_auto] w-max flex-row',
     },
-    //e(LogoImg),
+    e(LogoImg),
     e(LogoText),
   );
 }
 
 
-/*function LogoImg() {
+function LogoImg() {
   return e(
-    'h1',
+    'div',
     {
       style: {
-        backgroundImage: 'var(--gradient-6)',
-        fontFamily: 'Montserrat, sans-serif',
+        backgroundImage: 'url(img/my-logo/logo.svg), var(--gradient-6)',
       },
-      className: `${ui.btn1} rounded-[2vmin] text-[#f00] font-[900] 
-        flex justify-center items-center flex-col mr-[3px]`,
+      className: `${ui.btn1} rounded-[var(--radius)] text-[#f00] font-[900] 
+        flex justify-center items-center flex-col`,
     },
-    'G'
   );
-}*/
+}
+
 
 function LogoText() {
   return e(
@@ -55,8 +48,13 @@ function LogoText() {
     {
       style: {
         fontFamily: 'Montserrat, sans-serif',
+        flex: '0 1 auto',
+        textOverflow: 'ellipsis',
+        whileSpace: 'nowrap',
+        overflow: 'hidden',
+        minHeight: '0',
       },
-      className: `${ui.title1} font-[900] m-[2vmin]`,
+      className: `${ui.title1} font-[900]`,
     },
     'GameHub',
   );
@@ -70,11 +68,9 @@ function BtnPanel() {
   return e(
     'div',
     {
-      style: {
-      },
-      className: `w-max flex-row`,
+      className: `gap-[1rem] w-max flex-row`,
     },
-    e(Btn7, {className: 'fa-magnifying-glass', onClick: () => g.setIsInputSearshAc(!g.isInputSearshAc), bg: g.isInputSearshAc ? 'var(--gradient-9)' : 'var(--gradient-5)' }),
+    e(Btn7, {className: `fa-magnifying-glass ${g.isInputSearshAc ? 'active' : '' }`, onClick: () => {g.setIsInputSearshAc(!g.isInputSearshAc);}, }),
     e(ThemeBtn, {}),
     e(PageBtn),
   );
@@ -86,12 +82,10 @@ function ThemeBtn() {
   return e(
     'button',
     {
-      style: {
-      },
       onClick: () => {
         g.setIsDarkTheme(!g.isDarkTheme);
       },
-      className: `${ui.btn1} ${ui.title2} fa-solid ${(g.isDarkTheme == false ? ' fa-sun' : ' fa-moon')}`,
+      className: `${ui.btn1} theme fa-solid ${(g.isDarkTheme == false ? ' fa-sun' : ' fa-moon')}`,
     },
     
   );
@@ -103,9 +97,6 @@ function PageBtn() {
   return e(
     'button',
     {
-      style: {
-        backgroundImage: `var(--gradient-5)`,
-      },
       onClick: (e) => {
         g.setIsPanelPage(!g.isPanelPage);
         e.currentTarget.classList.toggle('active');

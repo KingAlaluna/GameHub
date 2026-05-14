@@ -21,8 +21,6 @@ export function FilterPanel(props) {
   return e(
     'div',
     {
-      style: {
-      },
       className: `h-max`,
     },
     e(Text3, {text: 'Виберіть фільтри:'}),

@@ -1,6 +1,5 @@
 import {e, s, f} from '../../data/config.js';
 import {Text1, Text7} from '../../layout/texts.js';
-import {CopyFooter} from '../../layout/copy-footer.js';
 import {ui} from '../../style-templates/all.js';
 
 
@@ -21,8 +20,6 @@ export function GameInfo() {
   return e(
     'div',
     {
-      style: {
-      },
       className: `h-max min-h-[100%] bg-[image:var(--gradient-1)]`,
     },
     e(GDGrid, {
@@ -35,7 +32,6 @@ export function GameInfo() {
     e(GDSynopsis, {des: i?.description}),
     e(Text1, {text: 'Скриншоти:'}),
     e(GDScreenshot, {screenshots: i?.screenshots}),
-    e(CopyFooter),
   );
 }
 
@@ -115,8 +111,9 @@ function GDInfoGrid(props) {
     {
       style: {
       },
-      className: `${ui.grid2} ${ui.border9}
-        h-max w-[90%] rounded-[2vmin] m-[5vmin] items-start`,
+      className: `${ui.grid2} ${'ui.border9'}
+        h-max w-[90%] rounded-[2vmin] m-[5vmin] items-start
+        bg-[var(--general-bg)]`,
     },
     e(Text7, {text: `Назва: ${gD?.title || 'невідомо'}`,}),
     e(Text7, {text: `Дата релізу: ${gD?.release_date || 'невідомо'}`,}),
@@ -149,7 +146,8 @@ function GDSynopsis(props) {
     {
       style: {
       },
-      className: `${ui.border9} rounded-[2vmin] w-[90%] m-[5vmin]`,
+      className: `${'ui.border9'} rounded-[2vmin] w-[90%] m-[5vmin]
+      bg-[var(--general-bg)]`,
     },
     e(GDSynopsisPanel),
     e(GDSynopsisText, {des: props.des}),

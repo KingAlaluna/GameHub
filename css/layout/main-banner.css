@@ -1,0 +1,52 @@
+.page-btn-line-1,
+.page-btn-line-2,
+.page-btn-line-3,
+#page-btn,
+.panel-page {
+  transition: all 0.3s ease;
+}
+
+/*#page-btn.active {
+  background-image: var(--gradient-9) !important;
+}*/
+
+
+#page-btn.active .page-btn-line-1 {
+  transform: rotate(45deg);
+  top: 45%;
+  left: 5%;
+  width: 90%;
+}
+#page-btn.active .page-btn-line-2 {
+  opacity: 0;
+}
+#page-btn.active .page-btn-line-3 {
+  transform: rotate(-45deg);
+  top: 45%;
+  left: 5%;
+  width: 90%;
+}
+
+
+
+.t-btn-1 {
+  /*background: var(--btn-bg);*
+  background: transparent;*/
+  background: var(--btn-bg);
+  
+  
+  &.active {
+    /*background: var(--btn-bg-active);
+    box-shadow: var(--btn-bg-active-shadow);*
+    border: var(--border);*/
+    color: var(--btn-active-color);
+  }
+  
+  /*&.theme {
+    color: var(--btn-theme-color);
+    
+    &.active {
+      color: var(--btn-theme-active-color);
+    }
+  }*/
+}
